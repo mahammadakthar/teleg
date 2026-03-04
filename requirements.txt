@@ -1,0 +1,16 @@
+torch
+torchvision
+torchaudio
+segmentation-models-pytorch
+python-docx
+kagglehub
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+tqdm
+scikit-image
+albumentations
+scipy
